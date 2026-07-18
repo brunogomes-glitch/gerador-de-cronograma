@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Gerador de Cronograma CFP - Academia Rafael Toro</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #131732; color: white; text-align: center; padding: 50px; margin: 0; }
+        .container { background-color: #f1f5f9; color: #131732; padding: 30px; border-radius: 8px; display: inline-block; text-align: left; box-shadow: 0px 4px 10px rgba(0,0,0,0.3); max-width: 500px; width: 100%; }
+        h1 { color: #e28743; margin-top: 0; font-size: 22px; text-align: center; }
+        p { font-size: 14px; color: #475569; text-align: center; margin-bottom: 25px; }
+        .btn { background-color: #e28743; color: white; border: none; padding: 12px 24px; font-weight: bold; border-radius: 4px; cursor: pointer; margin-top: 20px; width: 100%; font-size: 16px; }
+        .btn:hover { background-color: #c96f2c; }
+        label { font-size: 14px; display: block; margin: 12px 0; font-weight: bold; color: #1e293b; cursor: pointer; }
+        input[type="checkbox"] { margin-right: 10px; transform: scale(1.2); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Gerador de Checklist CFP®</h1>
+        <p>Selecione os módulos que deseja incluir no documento direcionado:</p>
+        <form action="/api/gerar" method="POST">
+            <label><input type="checkbox" name="modulo" value="M1"> Módulo 1 - Planejamento, Ética e Finanças</label>
+            <label><input type="checkbox" name="modulo" value="M2"> Módulo 2 - Gestão Financeira</label>
+            <label><input type="checkbox" name="modulo" value="M3"> Módulo 3 - Gestão de Ativos e Investimentos</label>
+            <label><input type="checkbox" name="modulo" value="M4"> Módulo 4 - Planejamento de Aposentadoria</label>
+            <label><input type="checkbox" name="modulo" value="M5"> Módulo 5 - Gestão de Riscos e Seguros</label>
+            <label><input type="checkbox" name="modulo" value="M6"> Módulo 6 - Planejamento Fiscal e Tributário</label>
+            <label><input type="checkbox" name="modulo" value="M7"> Módulo 7 - Planejamento Sucessório</label>
+            <label><input type="checkbox" name="modulo" value="M8"> Módulo 8 - Finanças Comportamentais</label>
+            <button type="submit" class="btn">Gerar PDF Filtrado</button>
+        </form>
+    </div>
+</body>
+</html>
